@@ -1,0 +1,30 @@
+/* Write your CSS here */
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px;
+}
+.button {
+  background-color: transparent;
+  border:
+    #ff0b37,
+    1px solid;
+  border-radius: 8px;
+  color: #ff0b37;
+  width: 100px;
+  height: 30px;
+  align-self: center;
+}
+p {
+  font-size: 14px;
+}
+@media screen and (min-width: 768px) {
+  p {
+    font-size: 20px;
+  }
+}
+@media (max-width: 576px) {
+  h1 {
+    display: block;
+  }
+}

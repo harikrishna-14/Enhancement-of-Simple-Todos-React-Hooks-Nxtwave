@@ -1,0 +1,28 @@
+/* Write your CSS here */
+.bg-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+  background-color: #ffc2a0;
+  background-size: cover;
+}
+.card-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow: auto;
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  height: 90%;
+  width: 90%;
+}
+.todos-container {
+  list-style-type: none;
+}
+h1 {
+  color: #ff8542;
+}

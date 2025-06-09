@@ -6,9 +6,7 @@
 }
 .button {
   background-color: transparent;
-  border:
-    #ff0b37,
-    1px solid;
+  border: #ff0b37, 1px solid;
   border-radius: 8px;
   color: #ff0b37;
   width: 100px;

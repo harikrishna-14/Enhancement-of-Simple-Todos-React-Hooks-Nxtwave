@@ -1,28 +1,57 @@
-/* Write your CSS here */
 .todo-item {
   display: flex;
   justify-content: space-between;
-  margin: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+  gap: 10px;
 }
+
+.todo-item p {
+  margin: 0;
+  font-size: 16px;
+  color: #000000;
+  flex: 1;
+  word-wrap: break-word;
+}
+
 .button {
   background-color: transparent;
-  border: #ff0b37, 1px solid;
-  border-radius: 8px;
+  border: 1px solid #ff0b37;
   color: #ff0b37;
-  width: 100px;
-  height: 30px;
-  align-self: center;
-}
-p {
+  border-radius: 4px;
+  padding: 6px 14px;
   font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
 }
-@media screen and (min-width: 768px) {
-  p {
+
+.button:hover {
+  background-color: #ffebee;
+}
+
+@media (max-width: 600px) {
+  h1 {
     font-size: 20px;
   }
-}
-@media (max-width: 576px) {
-  h1 {
-    display: block;
+
+  .card-container {
+    padding: 20px;
   }
+
+  .todo-item p {
+    font-size: 14px;
+  }
+
+  .button {
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+}
+.todo-text {
+  margin: 0;
+  padding: 0 8px;
+  font-size: 16px;
+  color: #333;
+  display: inline-block;
+  vertical-align: middle;
 }

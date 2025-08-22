@@ -1,28 +1,81 @@
-/* Write your CSS here */
 .bg-container {
+  background-color: #f9d9c4;
+  min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
   padding: 20px;
-  background-color: #ffc2a0;
-  background-size: cover;
 }
+
 .card-container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  overflow: auto;
-  background-color: white;
+  background-color: #ffffff;
+  padding: 30px;
   border-radius: 10px;
-  padding: 20px;
-  height: 90%;
-  width: 90%;
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
 }
+
+h1 {
+  color: #ff6f3c;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
 .todos-container {
   list-style-type: none;
+  padding: 0;
+  margin: 0;
 }
-h1 {
-  color: #ff8542;
+.add-todo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-todo-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.add-todo-input:focus {
+  border-color: #ff6f3c;
+}
+
+.add-todo-button {
+  background-color: #ff6f3c;
+  border: none;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.add-todo-button:hover {
+  background-color: #e85c2f;
+}
+
+@media (max-width: 600px) {
+  .add-todo-container {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .add-todo-input {
+    width: 100%;
+  }
+
+  .add-todo-button {
+    width: 100%;
+  }
 }
